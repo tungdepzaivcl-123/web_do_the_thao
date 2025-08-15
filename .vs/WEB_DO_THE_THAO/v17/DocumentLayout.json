@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\auth\\loginregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\auth\\loginregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\indexkh\\indexmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\indexkh\\indexmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\authcontroller\\logn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\authcontroller\\logn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\nguoidungs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\nguoidungs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\indexkh\\lichsumuahangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\indexkh\\lichsumuahangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\indexkh\\sanphammncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\indexkh\\sanphammncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\admins\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\admins\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\cua_hang_the_thao_tungtitcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\cua_hang_the_thao_tungtitcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\indexkh\\indexkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\indexkh\\indexkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\indexkh\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\indexkh\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\admins\\chuc_nang\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\admins\\chuc_nang\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\admins\\chuc_nang\\nguoidungscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\admins\\chuc_nang\\nguoidungscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\admins\\chuc_nang\\sanphamcontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\admins\\chuc_nang\\sanphamcontroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\controllers\\admins\\chuc_nang\\donhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:controllers\\admins\\chuc_nang\\donhangscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\donhangs\\duyetdon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\donhangs\\duyetdon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\lichsumuahang\\lichsumuahang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\lichsumuahang\\lichsumuahang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\danhgiasanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\danhgiasanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\datlaimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\datlaimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\diachigiaohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\diachigiaohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|d:\\btl\\de_tai_7_ngo_khanh_tung\\web_do_the_thao\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D19630B-7F1A-425B-AAB0-337EBD21465E}|WEB_DO_THE_THAO.csproj|solutionrelative:models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T09:49:17.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginRegister.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Auth\\LoginRegister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\LoginRegister.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Auth\\LoginRegister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\LoginRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T06:25:17.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NguoiDungsController.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\NguoiDungsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admins\\chuc_nang\\NguoiDungsController.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\NguoiDungsController.cs",
+              "RelativeToolTip": "Controllers\\Admins\\chuc_nang\\NguoiDungsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:15:24.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admins\\chuc_nang\\DashboardController.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\Admins\\chuc_nang\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:14:08.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Admins\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admins\\Dashboard.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Admins\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admins\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T05:29:49.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\NguoiDungs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\NguoiDungs\\Index.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\NguoiDungs\\Index.cshtml",
+              "RelativeToolTip": "Views\\NguoiDungs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T05:28:42.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "logn.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\AuthController\\logn.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController\\logn.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\AuthController\\logn.cs",
+              "RelativeToolTip": "Controllers\\AuthController\\logn.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwBAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T01:08:21.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T09:51:16.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IndexMeNu.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\IndexKH\\IndexMeNu.cshtml",
+              "RelativeDocumentMoniker": "Views\\IndexKH\\IndexMeNu.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\IndexKH\\IndexMeNu.cshtml",
+              "RelativeToolTip": "Views\\IndexKH\\IndexMeNu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T00:58:49.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:51:22.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DonHangsController.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\DonHangsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admins\\chuc_nang\\DonHangsController.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\DonHangsController.cs",
+              "RelativeToolTip": "Controllers\\Admins\\chuc_nang\\DonHangsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T05:26:27.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DuyetDon.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Donhangs\\DuyetDon.cshtml",
+              "RelativeDocumentMoniker": "Views\\Donhangs\\DuyetDon.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Donhangs\\DuyetDon.cshtml",
+              "RelativeToolTip": "Views\\Donhangs\\DuyetDon.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T05:25:51.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T05:25:46.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SanPhamControll.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\SanPhamControll.cs",
+              "RelativeDocumentMoniker": "Controllers\\Admins\\chuc_nang\\SanPhamControll.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\Admins\\chuc_nang\\SanPhamControll.cs",
+              "RelativeToolTip": "Controllers\\Admins\\chuc_nang\\SanPhamControll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T05:13:52.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T05:07:36.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\SanPham.cs",
+              "RelativeToolTip": "Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:59:18.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietDonHang.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:59:13.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cua_hang_the_thao_tungtitContext.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\Cua_hang_the_thao_tungtitContext.cs",
+              "RelativeDocumentMoniker": "Models\\Cua_hang_the_thao_tungtitContext.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\Cua_hang_the_thao_tungtitContext.cs",
+              "RelativeToolTip": "Models\\Cua_hang_the_thao_tungtitContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:59:11.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DatLaiMatKhau.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DatLaiMatKhau.cs",
+              "RelativeDocumentMoniker": "Models\\DatLaiMatKhau.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DatLaiMatKhau.cs",
+              "RelativeToolTip": "Models\\DatLaiMatKhau.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:59:07.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DiaChiGiaoHang.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DiaChiGiaoHang.cs",
+              "RelativeDocumentMoniker": "Models\\DiaChiGiaoHang.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DiaChiGiaoHang.cs",
+              "RelativeToolTip": "Models\\DiaChiGiaoHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:59:06.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "Models\\GioHang.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\GioHang.cs",
+              "RelativeToolTip": "Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:58:57.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:58:56.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DonHang.cs",
+              "RelativeDocumentMoniker": "Models\\DonHang.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DonHang.cs",
+              "RelativeToolTip": "Models\\DonHang.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T04:58:52.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LichSuMuaHang.cshtml",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\LichSuMuaHang\\LichSuMuaHang.cshtml",
+              "RelativeDocumentMoniker": "Views\\LichSuMuaHang\\LichSuMuaHang.cshtml",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Views\\LichSuMuaHang\\LichSuMuaHang.cshtml",
+              "RelativeToolTip": "Views\\LichSuMuaHang\\LichSuMuaHang.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAcwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T02:53:40.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IndexKH.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\IndexKH.cs",
+              "RelativeDocumentMoniker": "Controllers\\IndexKH\\IndexKH.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\IndexKH.cs",
+              "RelativeToolTip": "Controllers\\IndexKH\\IndexKH.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T02:47:53.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IndexKH\\CartController.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\CartController.cs",
+              "RelativeToolTip": "Controllers\\IndexKH\\CartController.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAuwGsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T01:12:06.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "Models\\NguoiDung.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\NguoiDung.cs",
+              "RelativeToolTip": "Models\\NguoiDung.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T00:40:51.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DanhGiaSanPham.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DanhGiaSanPham.cs",
+              "RelativeDocumentMoniker": "Models\\DanhGiaSanPham.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Models\\DanhGiaSanPham.cs",
+              "RelativeToolTip": "Models\\DanhGiaSanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T04:21:48.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LichSuMuaHangController.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\LichSuMuaHangController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IndexKH\\LichSuMuaHangController.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\LichSuMuaHangController.cs",
+              "RelativeToolTip": "Controllers\\IndexKH\\LichSuMuaHangController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowD4AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T17:23:28.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SanPhamMNController.cs",
+              "DocumentMoniker": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\SanPhamMNController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IndexKH\\SanPhamMNController.cs",
+              "ToolTip": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\Controllers\\IndexKH\\SanPhamMNController.cs",
+              "RelativeToolTip": "Controllers\\IndexKH\\SanPhamMNController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T05:10:56.403Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

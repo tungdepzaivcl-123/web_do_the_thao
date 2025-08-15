@@ -1,0 +1,1043 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model List<WEB_DO_THE_THAO.Models.SanPham>
+@if (TempData["ThongBao"] != null)
+{
+    <div class="alert alert-success">@TempData["ThongBao"]</div>
+}
+
+@{
+    Layout = null;
+    ViewData["Title"] = "Trang chủ - Sportswear Shop"; // Đặt tiêu đề cho trang
+    var tenNguoiDung = Context.Session.GetString("TenNguoiDung");
+    // Lấy số lượng sản phẩm trong giỏ hàng từ Session hoặc ViewBag nếu có
+    var cartItemCount = Context.Session.GetInt32("CartItemCount") ?? 0; // Đảm bảo có giá trị mặc định
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        /* --- CSS Variables --- */
+        :root {
+            --primary-color: #007bff;
+            --primary-dark: #0056b3;
+            --secondary-dark: #2c3e50;
+            --text-color: #333;
+            --light-bg: #f0f2f5;
+            --white: #fff;
+            --white-transparent: rgba(255, 255, 255, 0.8);
+            --red-price: #e74c3c;
+            --green-success: #28a745;
+            --green-success-dark: #218838;
+            --gold-hover: #ffd700;
+            --shadow-light: rgba(0, 0, 0, 0.08);
+            --shadow-medium: rgba(0, 0, 0, 0.15);
+            --shadow-dark: rgba(0, 0, 0, 0.2);
+            --transition-speed: 0.3s;
+        }
+
+        /* --- Base Styles --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            line-height: 1.6;
+            color: var(--text-color);
+        }
+
+        /* --- Navbar Styling --- */
+        .navbar {
+            transition: background-color var(--transition-speed) ease, backdrop-filter var(--transition-speed) ease, padding var(--transition-speed) ease;
+            font-weight: 600;
+            background-color: transparent !important;
+            backdrop-filter: blur(0) !important;
+        }
+
+            /* State at the top of the page */
+            .navbar.scroll-top {
+                padding: 1rem 1rem;
+            }
+
+            /* State when scrolled down */
+            .navbar.scroll-blur {
+                background: rgba(0, 0, 0, .8) !important;
+                backdrop-filter: blur(12px);
+                padding: .5rem 1rem;
+                box-shadow: 0 4px 15px var(--shadow-dark);
+            }
+
+        #brandLogo {
+            height: 48px;
+            transition: height var(--transition-speed) ease;
+        }
+
+        .navbar.scroll-blur #brandLogo {
+            height: 36px;
+        }
+
+        .navbar-brand span {
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: var(--white);
+            transition: color var(--transition-speed) ease;
+        }
+
+        .navbar-brand:hover span {
+            color: var(--primary-color);
+        }
+
+        .nav-link {
+            color: var(--white-transparent) !important;
+            transition: color var(--transition-speed) ease, transform var(--transition-speed) ease;
+            position: relative;
+        }
+
+            .nav-link:hover {
+                color: var(--white) !important;
+                transform: translateY(-2px);
+            }
+
+            .nav-link.active {
+                color: var(--primary-color) !important;
+                font-weight: 700;
+            }
+
+            .nav-link::after {
+                content: '';
+                position: absolute;
+                width: 0;
+                height: 2px;
+                bottom: -5px;
+                left: 50%;
+                background-color: var(--primary-color);
+                transition: all var(--transition-speed) ease-out;
+                transform: translateX(-50%);
+            }
+
+            .nav-link:hover::after,
+            .nav-link.active::after {
+                width: calc(100% - 10px);
+            }
+
+        .navbar-nav .nav-link:hover {
+            text-decoration: underline;
+            color: var(--gold-hover) !important; /* màu vàng ánh kim */
+        }
+
+        .navbar-toggler {
+            border: none;
+            color: var(--white);
+        }
+
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        .dropdown-menu {
+            background-color: rgba(0, 0, 0, 0.9);
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+        }
+
+        .dropdown-item {
+            color: var(--white-transparent);
+            transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+        }
+
+            .dropdown-item:hover, .dropdown-item:focus {
+                background-color: var(--primary-color);
+                color: var(--white);
+            }
+
+        /* Shopping Cart Icon */
+        .cart-icon .fa-shopping-bag {
+            font-size: 1.3rem;
+            color: var(--white);
+            transition: color var(--transition-speed) ease;
+        }
+
+            .cart-icon .fa-shopping-bag:hover {
+                color: var(--primary-color);
+            }
+
+        .cart-badge {
+            background-color: #dc3545 !important; /* Red badge */
+            font-size: 0.7em;
+            padding: 0.3em 0.6em;
+            border-radius: 50%;
+            top: 0;
+            right: -5px; /* Adjust position */
+        }
+
+        /* --- Fullscreen Slider --- */
+        #fullscreen-slider {
+            position: relative;
+            width: 100%;
+            height: 85vh;
+            overflow: hidden;
+        }
+
+            #fullscreen-slider .slide {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                transition: opacity 1s ease;
+                opacity: 0;
+            }
+
+                #fullscreen-slider .slide.active {
+                    opacity: 1;
+                    z-index: 1;
+                }
+
+            #fullscreen-slider img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                animation: ken-burns 15s infinite alternate; /* Apply Ken Burns directly here */
+            }
+
+        #slider-overlay-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(0,0,0,0.6) 20%, rgba(0,0,0,0.1) 80%);
+            display: flex;
+            align-items: center;
+            justify-content: flex-start; /* Align to start for content */
+            padding-left: 5%;
+            z-index: 1;
+        }
+
+        #slider-overlay {
+            color: var(--white);
+            text-shadow: 0 3px 8px rgba(0, 0, 0, .8);
+            max-width: 600px;
+            padding: 20px;
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+            opacity: 0;
+            transform: translateY(20px);
+            text-align: left;
+        }
+
+            #slider-overlay.visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            #slider-overlay h1 {
+                font-size: 3.5rem;
+                font-weight: 800;
+                line-height: 1.2;
+                color: var(--white);
+                margin-bottom: 1rem;
+            }
+
+            #slider-overlay p {
+                font-size: 1.3rem;
+                color: var(--white-transparent);
+                margin-bottom: 2rem;
+            }
+
+        #slider-btn {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 0.8rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: background-color var(--transition-speed) ease, transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+        }
+
+            #slider-btn:hover {
+                background-color: var(--primary-dark);
+                border-color: var(--primary-dark);
+                transform: translateY(-3px);
+                box-shadow: 0 8px 15px rgba(0, 123, 255, 0.3);
+            }
+
+        /* Corrected Ken Burns animation */
+        @@keyframes ken-burns {
+            0% {
+                transform: scale(1.05) translate(0, 0);
+            }
+
+            50% {
+                transform: scale(1.15) translate(-2%, 2%);
+            }
+
+            100% {
+                transform: scale(1.05) translate(0, 0);
+            }
+        }
+
+        /* Parallax effect on mouse move (if desired, requires JS) */
+        #fullscreen-slider.parallax .slide.active img {
+            transition: transform .2s ease-out;
+        }
+
+        /* --- Main Content Area --- */
+        .content-wrap {
+            padding-top: 50px;
+            padding-bottom: 50px;
+            min-height: 50vh;
+        }
+
+        /* Search Bar */
+        .search-bar-container {
+            padding: 20px;
+            background-color: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 5px 20px var(--shadow-light);
+            max-width: 800px;
+            margin: -70px auto 50px auto;
+            position: relative;
+            z-index: 5;
+        }
+
+            .search-bar-container .form-control {
+                border-radius: 50px;
+                padding: 0.8rem 1.5rem;
+                border: 1px solid #ddd;
+                transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            }
+
+                .search-bar-container .form-control:focus {
+                    border-color: var(--primary-color);
+                    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+                }
+
+            .search-bar-container .btn-primary {
+                border-radius: 50px;
+                padding: 0.8rem 1.5rem;
+                font-weight: 600;
+                background-color: var(--primary-color);
+                border-color: var(--primary-color);
+                transition: background-color var(--transition-speed) ease, transform var(--transition-speed) ease;
+            }
+
+                .search-bar-container .btn-primary:hover {
+                    background-color: var(--primary-dark);
+                    border-color: var(--primary-dark);
+                    transform: translateY(-2px);
+                }
+
+        /* Product Listing */
+        h2.section-title {
+            font-weight: 700;
+            color: var(--secondary-dark);
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+            h2.section-title::after {
+                content: '';
+                position: absolute;
+                left: 50%;
+                bottom: 0;
+                transform: translateX(-50%);
+                width: 80px;
+                height: 4px;
+                background-color: var(--primary-color);
+                border-radius: 2px;
+            }
+
+        .product-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all var(--transition-speed) ease;
+            box-shadow: 0 8px 20px var(--shadow-light);
+        }
+
+            .product-card:hover {
+                box-shadow: 0 12px 25px var(--shadow-medium);
+                transform: translateY(-8px);
+            }
+
+        .product-image {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+            border-bottom: 1px solid #eee;
+        }
+
+        .product-card .card-body {
+            padding: 20px;
+        }
+
+        .product-card .card-title {
+            font-weight: 600;
+            color: #34495e; /* Slightly different dark text */
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            height: 50px;
+            overflow: hidden;
+        }
+
+        .product-card .product-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--red-price);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .add-to-cart-btn {
+            background-color: var(--green-success);
+            border-color: var(--green-success);
+            color: var(--white);
+            padding: 0.6rem 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all var(--transition-speed) ease;
+            font-size: 0.95rem;
+        }
+
+            .add-to-cart-btn:hover {
+                background-color: var(--green-success-dark);
+                border-color: #1e7e34; /* Slightly darker green */
+                transform: translateY(-2px);
+                box-shadow: 0 5px 10px rgba(40, 167, 69, 0.2);
+            }
+
+        /* --- Footer Styling --- */
+        footer {
+            background-color: var(--secondary-dark) !important;
+            color: var(--white-transparent);
+            padding-top: 60px;
+            padding-bottom: 30px;
+            border-top: 5px solid #3498db; /* Blue accent line */
+        }
+
+            footer h5, footer h6 {
+                color: var(--white);
+                font-weight: 700;
+                margin-bottom: 20px;
+            }
+
+            footer p {
+                font-size: 0.95rem;
+                line-height: 1.8;
+                color: rgba(255, 255, 255, 0.7);
+            }
+
+            footer a {
+                color: rgba(255, 255, 255, 0.7);
+                text-decoration: none;
+                transition: color 0.2s ease;
+            }
+
+                footer a:hover {
+                    color: var(--primary-color);
+                    text-decoration: underline;
+                }
+
+        .footer-social-icons a {
+            color: var(--white);
+            font-size: 1.5rem;
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+            .footer-social-icons a:hover {
+                color: var(--primary-color);
+                transform: translateY(-3px);
+            }
+
+        .footer-bottom-info img {
+            height: 35px;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+            .footer-bottom-info img:hover {
+                opacity: 1;
+            }
+
+        /* --- Responsive Adjustments --- */
+        @@media (max-width: 992px) {
+            #slider-overlay h1 {
+                font-size: 2.8rem;
+            }
+
+            #slider-overlay p {
+                font-size: 1.1rem;
+            }
+
+            #slider-btn {
+                padding: 0.6rem 2rem;
+                font-size: 1rem;
+            }
+        }
+
+        @@media (max-width: 768px) {
+            .navbar {
+                padding: .75rem 1rem !important;
+            }
+
+                .navbar.scroll-blur {
+                    padding: .5rem 1rem !important;
+                }
+
+            #brandLogo {
+                height: 38px;
+            }
+
+            .navbar.scroll-blur #brandLogo {
+                height: 30px;
+            }
+
+            .navbar-brand span {
+                font-size: 1.4rem;
+            }
+            /* Auth links on mobile should always be visible in dropdown */
+            .navbar .dropdown-menu {
+                display: block; /* Override hidden */
+            }
+
+            #fullscreen-slider {
+                height: 70vh;
+            }
+
+            #slider-overlay-container {
+                justify-content: center;
+                text-align: center;
+                padding-left: 0;
+            }
+
+            #slider-overlay {
+                width: 90%;
+                text-align: center;
+            }
+
+                #slider-overlay h1 {
+                    font-size: 2.2rem;
+                }
+
+                #slider-overlay p {
+                    font-size: 1rem;
+                }
+
+            #slider-btn {
+                width: 100%;
+                max-width: 250px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .search-bar-container {
+                padding: 15px;
+            }
+
+                .search-bar-container .btn {
+                    flex-shrink: 0;
+                }
+
+            h2.section-title {
+                font-size: 1.8rem;
+            }
+
+                h2.section-title::after {
+                    width: 60px;
+                }
+
+            .product-card .card-title {
+                font-size: 1rem;
+                height: auto;
+            }
+
+            .product-card .product-price {
+                font-size: 1.1rem;
+            }
+
+            .add-to-cart-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @@media (max-width: 576px) {
+            .footer-bottom-info .d-flex {
+                flex-wrap: wrap;
+                justify-content: center !important;
+            }
+
+            .footer-bottom-info img {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header >
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow-sm" style="background-color:aqua" >
+            <div class="container-fluid px-4">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="/">
+                    <img src="https://plus.unsplash.com/premium_photo-1669075651585-4410950e2eb8?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Logo" width="50" height="50" class="rounded-circle shadow-sm me-2" id="brandLogo">
+                    <span class="fw-bold fs-5">Sportswear</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="/"><i class="fas fa-home me-1"></i>Trang chủ</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-tshirt me-1"></i> Sản phẩm
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item loai-item" href="#" data-loai="Áo">👕 Áo</a></li>
+                                <li><a class="dropdown-item loai-item" href="#" data-loai="Giày">👟 Giày</a></li>
+                                <li><a class="dropdown-item loai-item" href="#" data-loai="Phụ kiện">🎒 Phụ kiện</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="nav-link" href="@Url.Action("Index", "SanPhamMN")">
+                                        <i class="fas fa-sign-in-alt me-2"></i> 📦 Tất cả sản phẩm
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="/Contact"><i class="fas fa-envelope me-1"></i>Liên hệ</a></li>
+                    </ul>
+
+                    <ul class="navbar-nav ms-auto align-items-center gap-3">
+                        <li class="nav-item position-relative">
+                            <a class="nav-link" href="/Cart">
+                                <i class="fas fa-shopping-cart fa-lg"></i>
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    @cartItemCount
+                                    <span class="visually-hidden">Sản phẩm trong giỏ hàng</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            @if (string.IsNullOrEmpty(tenNguoiDung))
+                            {
+                                <a class="nav-link" href="@Url.Action("LoginRegister", "Auth")">
+                                    <i class="fas fa-sign-in-alt me-2"></i> Đăng nhập
+                                </a>
+                            }
+                            else
+                            {
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                                    <i class="fas fa-user-circle me-1"></i> Xin chào, @tenNguoiDung
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="/TaiKhoan"><i class="fas fa-cog me-2"></i> Tài khoản</a></li>
+                                    <li><a class="dropdown-item" href="@Url.Action("DangXuat", "Auth")"><i class="fas fa-sign-out-alt me-2"></i> Đăng xuất</a></li>
+                                    <li><a class="dropdown-item" href="@Url.Action("LichSuMuaHang", "LichSuMuaHang")"><i class="fas fa-sign-out-alt me-2"></i> lịch sử mua hàng</a></li>
+                                </ul>
+                            }
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="fullscreen-slider" class="mt-5 pt-4">
+
+            <div class="slide active"
+                 data-title="🔥 Bộ Sưu Tập Mới"
+                 data-desc="Khám phá phong cách thể thao mới nhất – đẹp, mạnh mẽ, cá tính."
+                 data-link="/SanPham">
+                <img src="https://plus.unsplash.com/premium_photo-1661780526663-acc12182962f?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+            </div>
+            <div class="slide active"
+                 data-title="🔥 Bộ Sưu Tập Mới"
+                 data-desc="Khám phá phong cách thể thao mới nhất – đẹp, mạnh mẽ, cá tính."
+                 data-link="/SanPham">
+                <img src="https://images.unsplash.com/photo-1651671488026-7a14be2e03c2?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+            </div>
+            <div class="slide active"
+                 data-title="🔥 Bộ Sưu Tập Mới"
+                 data-desc="Khám phá phong cách thể thao mới nhất – đẹp, mạnh mẽ, cá tính."
+                 data-link="/SanPham">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=2070" alt="">
+            </div>
+            <div class="slide"
+                 data-title="🏋️ Thiết Bị Tập Luyện"
+                 data-desc="Trang bị đầy đủ cho phòng tập tại gia – chuẩn thể hình!"
+                 data-link="/SanPham/Equipment">
+                <img src="https://plus.unsplash.com/premium_photo-1710380779456-af5a52b5c7ea?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=" ">
+            </div>
+            <div class="slide"
+                 data-title="👟 Giày Thể Thao Cao Cấp"
+                 data-desc="Bền bỉ - Êm ái - Phong cách! Khám phá ngay."
+                 data-link="/SanPham/Giay">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2070" alt="">
+            </div>
+
+            <div id="slider-overlay-container">
+                <div id="slider-overlay">
+                    <h1 id="slider-title" class="fw-bold"></h1>
+                    <p id="slider-desc" class="fs-5"></p>
+                    <a id="slider-btn" href="#" class="btn btn-outline-light rounded-pill px-4 py-2" data-bs-toggle="modal" data-bs-target="#modalMuaNgay">
+                        MUA NGAY <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container py-5 content-wrap">
+            <!-- 🔎 Tìm kiếm -->
+            <h2 class="text-center mb-5 fw-bold">🔎 Tìm kiếm sản phẩm</h2>
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8">
+                    <form class="d-flex">
+                        <input class="form-control me-2 rounded-pill shadow-sm" type="search" name="q" placeholder="Nhập tên sản phẩm..." aria-label="Tìm kiếm">
+                        <button class="btn btn-primary rounded-pill" type="submit">
+                            <i class="fas fa-search me-1"></i> Tìm
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- 🆕 Sản phẩm mới nhất -->
+            <h3 class="text-center mb-4 fw-bold">🔥 Sản phẩm mới nhất</h3>
+
+            @if (Model != null && Model.Any())
+            {
+                <div class="row g-4">
+                    @foreach (var sp in Model)
+                    {
+                        <div class="col-sm-6 col-md-4 col-lg-3">
+                            <div class="card h-100 shadow-sm border-0 product-card">
+                                <div class="position-relative">
+                                    <img src="~/images/@(sp.HinhAnh ?? "default.jpg")" class="card-img-top rounded-top product-image" alt="@sp.TenSanPham" />
+                                    <span class="badge bg-danger position-absolute top-0 end-0 m-2">Mới</span>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h6 class="card-title text-truncate">@sp.TenSanPham</h6>
+                                    <p class="fw-bold text-primary">@sp.Gia.ToString("N0") ₫</p>
+                                    <div class="mt-auto">
+                                        <a href="#"
+                                           class="btn btn-sm btn-outline-success rounded-pill add-to-cart-btn w-100"
+                                           data-masp="@sp.MaSanPham">
+                                            🛒 Thêm vào giỏ
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <div class="text-center text-muted py-5">
+                    <p><i class="fas fa-box-open me-2"></i> Không tìm thấy sản phẩm nào.</p>
+                    <p>Hãy thử từ khoá khác hoặc quay lại sau nhé 💬</p>
+                </div>
+            }
+        </div>
+
+        <!-- ✅ Toast hiển thị mượt -->
+        <div class="position-fixed top-0 end-0 p-3" style="z-index: 1055">
+            <div id="toastContainer"></div>
+        </div>
+
+        <script>
+                        document.addEventListener('DOMContentLoaded', function () {
+                document.querySelectorAll('.loai-item').forEach(item => {
+                    item.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        const loai = this.getAttribute('data-loai');
+
+                        fetch(`/SanPhamMEnu/SanPhamTheoLoai?loai=${encodeURIComponent(loai)}`)
+                            .then(res => res.text())
+                            .then(html => {
+                                document.getElementById('sanPhamContent').innerHTML = html;
+                            })
+                            .catch(err => {
+                                console.error('Lỗi khi tải sản phẩm theo loại:', err);
+                                alert("Đã có lỗi xảy ra khi tải sản phẩm!");
+                            });
+                    });
+                });
+            });
+                        document.addEventListener('DOMContentLoaded', function () {
+                const toastContainer = document.getElementById('toastContainer');
+
+                function showToast(message, success = true) {
+                    const toast = document.createElement('div');
+                    toast.className = `toast align-items-center text-white ${success ? 'bg-success' : 'bg-danger'} border-0 show`;
+                    toast.setAttribute('role', 'alert');
+                    toast.setAttribute('aria-live', 'assertive');
+                    toast.setAttribute('aria-atomic', 'true');
+                    toast.innerHTML = `
+                        <div class="d-flex">
+                            <div class="toast-body">${message}</div>
+                            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                        </div>
+                    `;
+                    toastContainer.appendChild(toast);
+                    setTimeout(() => toast.remove(), 4000);
+                }
+
+                document.querySelectorAll('.add-to-cart-btn').forEach(button => {
+                    button.addEventListener('click', function (e) {
+                        e.preventDefault();
+
+                        // 🔒 Ngăn spam click
+                        if (this.classList.contains('loading')) return;
+
+                        const maSanPham = this.getAttribute('data-masp');
+                        this.classList.add('loading'); // Tạm disable
+
+                        fetch('/Cart/AddToCartAjax', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                            body: `maSanPham=${maSanPham}`
+                        })
+                            .then(res => res.ok ? res.json() : Promise.reject("Lỗi phản hồi server"))
+                            .then(data => {
+                                if (data.success) {
+                                    showToast(data.message);
+                                    const cartCountEl = document.getElementById('cart-count');
+                                    if (cartCountEl) cartCountEl.textContent = data.cartCount;
+                                } else {
+                                    showToast(data.message, false);
+                                }
+                            })
+                            .catch(err => {
+                                console.error("Lỗi fetch:", err);
+                                showToast("Có lỗi xảy ra!", false);
+                            })
+                            .finally(() => {
+                                this.classList.remove('loading'); // Kích hoạt lại nút
+                            });
+                    });
+                });
+            });
+
+        </script>
+    </main>
+
+
+    <footer class="bg-dark text-white pt-5">
+        <div class="container">
+            <div class="row pb-4 border-bottom border-secondary">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+
+                    <h5>COOLMATE lắng nghe bạn!</h5>
+                    <p>Chúng tôi luôn trân trọng và mong đợi nhận được mọi ý kiến đóng góp từ khách hàng để có thể nâng cấp trải nghiệm dịch vụ và sản phẩm tốt hơn nữa.</p>
+                    <a href="#" class="btn btn-outline-light rounded-pill px-4 py-2">ĐÓNG GÓP Ý KIẾN <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <p class="mb-1"><strong>Hotline:</strong><br>1900.272737 - 028.7777.2737<br>(8:30 - 22:00)</p>
+                    <p class="mb-0"><strong>Email:</strong><br>Cool@coolmate.me</p>
+                </div>
+                <div class="col-lg-3 col-md-6 d-flex align-items-center justify-content-md-end justify-content-start gap-3 fs-4 mt-3 mt-lg-0 footer-social-icons">
+                    <a href="https://www.facebook.com/n.khanh.tung?locale=vi_VN" class="text-white"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-zalo"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="row py-5">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>COOLCLUB</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Đăng kí thành viên</a></li>
+                        <li><a href="#">Ưu đãi & Đặc quyền</a></li>
+                    </ul>
+                    <h6>TÀI LIỆU - TUYỂN DỤNG</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Tuyển dụng</a></li>
+                        <li><a href="#">Đăng ký bản quyền</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>CHÍNH SÁCH</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Chính sách đổi trả 60 ngày</a></li>
+                        <li><a href="#">Chính sách khuyến mãi</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Chính sách giao hàng</a></li>
+                        <li><a href="#">Lịch sử thay đổi website</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>CHĂM SÓC KHÁCH HÀNG</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Trải nghiệm mua sắm 100% hài lòng</a></li>
+                        <li><a href="#">Hỏi đáp - FAQs</a></li>
+                    </ul>
+                    <h6>KIẾN THỨC MẶC ĐẸP</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Hướng dẫn chọn size đồ nam</a></li>
+                        <li><a href="#">Hướng dẫn chọn size đồ nữ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h6>VỀ COOLMATE</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Quy tắc ứng xử của Coolmate</a></li>
+                        <li><a href="#">Coolmate 101</a></li>
+                        <li><a href="#">DVKH xuất sắc</a></li>
+                        <li><a href="#">Câu chuyện về Coolmate</a></li>
+                        <li><a href="#">Nhà máy</a></li>
+                        <li><a href="#">Care & Share</a></li>
+                        <li><a href="#">Cam kết bền vững</a></li>
+                        <li><a href="#">Tầm nhìn 2030</a></li>
+                    </ul>
+                </div>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTbuDU2cjE7-Wc-WEnDNxJ3TPZmNIc_Vhp3g&s" alt="Alternate Text" />
+            <div class="text-center border-top border-secondary pt-4 pb-2 footer-bottom-info">
+                <p class="mb-1">&copy; CÔNG TY TÙNG TÍT</p>
+                <div class="mb-3">
+                    <a href="@Url.Action("DangNhapAdmin", "Admins")" class="btn btn-outline-primary">
+                        <i class="fas fa-arrow-left"></i> Quay về trang Admin
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // --- Navbar Scroll Effect ---
+            const navbar = document.querySelector('.navbar');
+            const brandLogo = document.getElementById('brandLogo');
+
+            const handleScroll = () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scroll-blur');
+                    navbar.classList.remove('scroll-top');
+                    // No need to explicitly add/remove 'hidden' class if CSS handles opacity/transform for .auth-link-container
+                } else {
+                    navbar.classList.add('scroll-top');
+                    navbar.classList.remove('scroll-blur');
+                }
+            };
+
+            window.addEventListener('scroll', handleScroll);
+            handleScroll(); // Initial check
+
+            // --- Fullscreen Slider ---
+            const slides = document.querySelectorAll('#fullscreen-slider .slide');
+            const sliderTitle = document.getElementById('slider-title');
+            const sliderDesc = document.getElementById('slider-desc');
+            const sliderBtn = document.getElementById('slider-btn');
+            const sliderOverlay = document.getElementById('slider-overlay');
+            let currentSlideIndex = 0;
+
+            const updateSliderContent = (index) => {
+                const activeSlide = slides[index];
+                const title = activeSlide.dataset.title;
+                const desc = activeSlide.dataset.desc;
+                const link = activeSlide.dataset.link;
+
+                // Animate out current content
+                sliderOverlay.classList.remove('visible');
+
+                setTimeout(() => {
+                    sliderTitle.textContent = title;
+                    sliderDesc.textContent = desc;
+                    sliderBtn.href = link;
+                    // Animate in new content
+                    sliderOverlay.classList.add('visible');
+                }, 500); // Match this with the transition duration of #slider-overlay
+            };
+
+            const showNextSlide = () => {
+                slides[currentSlideIndex].classList.remove('active');
+                currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+                slides[currentSlideIndex].classList.add('active');
+                updateSliderContent(currentSlideIndex);
+            };
+
+            // Initial content load
+            updateSliderContent(currentSlideIndex);
+
+            // Auto-advance slides
+            setInterval(showNextSlide, 7000); // Change slide every 7 seconds
+
+            // Optional: Parallax effect on mouse move
+            const fullscreenSlider = document.getElementById('fullscreen-slider');
+            fullscreenSlider.addEventListener('mousemove', (e) => {
+                const activeImage = document.querySelector('#fullscreen-slider .slide.active img');
+                if (activeImage) {
+                    const speed = -0.01; // Adjust for intensity
+                    const x = (window.innerWidth / 2 - e.clientX) * speed;
+                    const y = (window.innerHeight / 2 - e.clientY) * speed;
+                    activeImage.style.transform = `scale(1.05) translate(${x}px, ${y}px)`;
+                }
+            });
+
+            fullscreenSlider.addEventListener('mouseleave', () => {
+                const activeImage = document.querySelector('#fullscreen-slider .slide.active img');
+                if (activeImage) {
+                    activeImage.style.transform = `scale(1.05) translate(0, 0)`; // Reset on mouse leave
+                }
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Bắt sự kiện click vào nút "Thêm vào giỏ"
+            document.querySelectorAll('.btn-add-to-cart').forEach(button => {
+                button.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const maSanPham = this.dataset.id;
+
+                    fetch('/Cart/AddToCartAjax', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({ maSanPham: parseInt(maSanPham) })
+                    })
+                        .then(res => res.json())
+                        .then(data => {
+                            if (data.success) {
+                                alert(data.message); // hoặc bạn có thể dùng Toast
+                                document.getElementById('cart-count').textContent = data.cartCount;
+                            } else {
+                                alert(data.message);
+                            }
+                        })
+                        .catch(error => console.error('Lỗi:', error));
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

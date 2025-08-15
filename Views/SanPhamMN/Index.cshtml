@@ -1,0 +1,102 @@
+﻿@model List<WEB_DO_THE_THAO.Models.SanPham>
+
+<main class="container mt-5">
+    <div id="toastContainer" class="position-fixed bottom-0 end-0 p-3 z-3"></div>
+    <div class="mb-3">
+        <a href="@Url.Action("IndexMeNu", "IndexKH")" class="btn btn-outline-primary">
+            <i class="fas fa-arrow-left"></i> Quay về trang Menu
+        </a>
+    </div>
+    <h2 class="text-center fw-bold">📦 Tất cả sản phẩm</h2>
+
+    <div class="text-center my-3">
+        <button class="btn btn-outline-primary mx-1 loai-btn" data-loai="Áo">👕 Áo</button>
+        <button class="btn btn-outline-primary mx-1 loai-btn" data-loai="Giày">👟 Giày</button>
+        <button class="btn btn-outline-primary mx-1 loai-btn" data-loai="Phụ kiện">🎒 Phụ kiện</button>
+        <button class="btn btn-outline-dark mx-1 loai-btn" data-loai="">🔄 Tất cả</button>
+    </div>
+
+    <div id="product-container">
+        @await Html.PartialAsync("_SanPhamCards", Model)
+    </div>
+</main>
+
+@section Scripts {
+    <script>
+        function showToast(message, success = true) {
+            const toast = document.createElement('div');
+            toast.className = `toast align-items-center text-white ${success ? 'bg-success' : 'bg-danger'} border-0 show`;
+            toast.setAttribute('role', 'alert');
+            toast.setAttribute('aria-live', 'assertive');
+            toast.setAttribute('aria-atomic', 'true');
+            toast.innerHTML = `
+                <div class="d-flex">
+                    <div class="toast-body">${message}</div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                </div>
+            `;
+            document.getElementById('toastContainer').appendChild(toast);
+            setTimeout(() => toast.remove(), 4000);
+        }
+
+        function initAddToCartButtons() {
+            document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    if (btn.classList.contains('loading')) return;
+
+                    const maSanPham = btn.getAttribute('data-masp');
+                    btn.classList.add('loading');
+
+                    fetch('/Cart/AddToCartAjax', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                        body: `maSanPham=${maSanPham}`
+                    })
+                        .then(res => res.ok ? res.json() : Promise.reject("Lỗi phản hồi server"))
+                        .then(data => {
+                            showToast(data.message, data.success);
+                            const cartCountEl = document.getElementById('cart-count');
+                            if (data.success && cartCountEl) {
+                                cartCountEl.textContent = data.cartCount;
+                            }
+                        })
+                        .catch(err => {
+                            console.error("Lỗi fetch:", err);
+                            showToast("Có lỗi xảy ra!", false);
+                        })
+                        .finally(() => {
+                            btn.classList.remove('loading');
+                        });
+                });
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            // Xử lý filter theo loại
+            document.querySelectorAll('.loai-btn').forEach(button => {
+                button.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const loai = this.getAttribute('data-loai');
+
+                        fetch(`/SanPhamMN/SanPhamTheoLoai?loai=${encodeURIComponent(loai)}`)
+                         .then(res => res.text())
+                        .then(html => {
+                            const container = document.getElementById('product-container');
+                            if (container) {
+                                container.innerHTML = html;
+                                initAddToCartButtons(); // Khởi tạo lại nút sau khi innerHTML
+                            }
+                        })
+                        .catch(err => {
+                            console.error('Lỗi khi tải sản phẩm theo loại:', err);
+                            showToast("Đã có lỗi xảy ra khi tải sản phẩm!", false);
+                        });
+                });
+            });
+
+            initAddToCartButtons(); // Khởi tạo nút lúc load trang
+        });
+    </script>
+}

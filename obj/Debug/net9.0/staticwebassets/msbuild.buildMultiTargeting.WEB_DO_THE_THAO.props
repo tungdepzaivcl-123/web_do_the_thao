@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\WEB_DO_THE_THAO.props" />
+</Project>

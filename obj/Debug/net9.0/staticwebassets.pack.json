@@ -1,0 +1,353 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\WEB_DO_THE_THAO.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WEB_DO_THE_THAO.dl03ss7qe2.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\004c689c-496e-47f3-aa40-531a7ceeb248.webp",
+      "PackagePath": "staticwebassets\\images\\004c689c-496e-47f3-aa40-531a7ceeb248.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\0884ec16-e5da-49e9-8389-9229a2688b3b.png",
+      "PackagePath": "staticwebassets\\images\\0884ec16-e5da-49e9-8389-9229a2688b3b.png"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\0fc7a20d-4949-4c6e-8aa3-2860f7f13431.jpg",
+      "PackagePath": "staticwebassets\\images\\0fc7a20d-4949-4c6e-8aa3-2860f7f13431.jpg"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\1045c43e-f134-4723-bad0-b899b2bdbf22.jpg",
+      "PackagePath": "staticwebassets\\images\\1045c43e-f134-4723-bad0-b899b2bdbf22.jpg"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\13c4b367-e2b0-4dbf-954c-2989de2c8927.avif",
+      "PackagePath": "staticwebassets\\images\\13c4b367-e2b0-4dbf-954c-2989de2c8927.avif"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\1af7ae3a-5e07-4cef-b51e-42e252928188.webp",
+      "PackagePath": "staticwebassets\\images\\1af7ae3a-5e07-4cef-b51e-42e252928188.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\3cf94ffa-1a16-4f74-b27a-5f8927ae6240.jpg",
+      "PackagePath": "staticwebassets\\images\\3cf94ffa-1a16-4f74-b27a-5f8927ae6240.jpg"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\3fbfc2f6-9409-488b-8a69-f9b031536ca5.jpg",
+      "PackagePath": "staticwebassets\\images\\3fbfc2f6-9409-488b-8a69-f9b031536ca5.jpg"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\4d877c08-eb93-45df-b499-822bae669216.webp",
+      "PackagePath": "staticwebassets\\images\\4d877c08-eb93-45df-b499-822bae669216.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\54b84709-ca9a-4600-a52b-618e1d7773fd.jpg",
+      "PackagePath": "staticwebassets\\images\\54b84709-ca9a-4600-a52b-618e1d7773fd.jpg"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\7c743685-a6fa-400d-973d-edbee658145d.png",
+      "PackagePath": "staticwebassets\\images\\7c743685-a6fa-400d-973d-edbee658145d.png"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\a48d4b47-d107-456c-bbd4-1f68d89ddb7a.webp",
+      "PackagePath": "staticwebassets\\images\\a48d4b47-d107-456c-bbd4-1f68d89ddb7a.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\a4933b2f-530d-4cb7-b174-256e881ee75e.png",
+      "PackagePath": "staticwebassets\\images\\a4933b2f-530d-4cb7-b174-256e881ee75e.png"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\a81db299-67cd-43f2-9082-4bc11274d666.png",
+      "PackagePath": "staticwebassets\\images\\a81db299-67cd-43f2-9082-4bc11274d666.png"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\ba596a77-236a-4ae9-9386-fe7060dd211a.webp",
+      "PackagePath": "staticwebassets\\images\\ba596a77-236a-4ae9-9386-fe7060dd211a.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\cf1d1454-1058-4976-ad26-aa65ad961ec1.jpg",
+      "PackagePath": "staticwebassets\\images\\cf1d1454-1058-4976-ad26-aa65ad961ec1.jpg"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\dc71f975-8576-4be7-8c06-1d4b751cd810.webp",
+      "PackagePath": "staticwebassets\\images\\dc71f975-8576-4be7-8c06-1d4b751cd810.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\images\\e03be821-233c-485f-8eef-c8fd8dc2ab4d.webp",
+      "PackagePath": "staticwebassets\\images\\e03be821-233c-485f-8eef-c8fd8dc2ab4d.webp"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "D:\\BTL\\DE_TAI_7_NGO_KHANH_TUNG\\WEB_DO_THE_THAO\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.WEB_DO_THE_THAO.props",
+      "PackagePath": "build\\WEB_DO_THE_THAO.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.WEB_DO_THE_THAO.props",
+      "PackagePath": "buildMultiTargeting\\WEB_DO_THE_THAO.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.WEB_DO_THE_THAO.props",
+      "PackagePath": "buildTransitive\\WEB_DO_THE_THAO.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

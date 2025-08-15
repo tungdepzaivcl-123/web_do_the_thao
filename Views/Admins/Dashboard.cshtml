@@ -1,0 +1,193 @@
+﻿@using Microsoft.AspNetCore.Http
+@{
+    var tenAdmin = Context.Session.GetString("TenAdmin");
+    ViewData["Title"] ??= "Trang quản trị tổng hợp";
+    ViewData["Description"] ??= "Bảng điều khiển quản trị hệ thống";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row min-vh-100">
+    <!-- Sidebar -->
+    <nav class="col-md-3 col-lg-2 d-md-block bg-dark sidebar collapse pt-3 pb-3 shadow-lg text-white">
+        <div class="position-sticky">
+            <h6 class="sidebar-heading px-3 text-uppercase text-white-50">Quản lý</h6>
+            <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#" data-url="@Url.Action("DuyetDon", "DonHangs")">
+                        <i class="bi bi-file-earmark-check-fill me-2"></i> Đơn hàng
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#" data-url="@Url.Action("Index", "NguoiDungs")">
+                        <i class="bi bi-people-fill me-2"></i> Người dùng
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#" data-url="@Url.Action("Index", "SanPhams")">
+                        <i class="bi bi-box-fill me-2"></i> Sản phẩm
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#" data-url="@Url.Action("Index", "NhanViens")">
+                        <i class="bi bi-person-gear me-2"></i> Nhân viên
+                    </a>
+                </li>
+            </ul>
+
+            <h6 class="sidebar-heading px-3 mt-4 mb-1 text-white-50">Cài đặt</h6>
+            <ul class="nav flex-column mb-2">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#" data-url="@Url.Action("CaiDat", "Admins")">
+                        <i class="bi bi-gear-fill me-2"></i> Cài đặt chung
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-danger" asp-controller="Admins" asp-action="DangXuat">
+                        <i class="bi bi-box-arrow-right me-2"></i> Đăng xuất
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4 bg-light" id="admin-dashboard-main-content">
+        <div class="d-flex justify-content-between flex-wrap align-items-center pb-3 border-bottom">
+            <h1 class="h3 text-primary">Trang tổng quan</h1>
+            <h5 class="text-muted">Chào, <strong class="text-dark">@tenAdmin</strong></h5>
+        </div>
+
+        <div class="mt-4" id="dynamic-content-placeholder">
+            <p class="text-muted">👉 Chọn chức năng ở menu bên trái để thao tác.</p>
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sidebarLinks = document.querySelectorAll('.sidebar .nav-link[data-url]');
+            const mainContent = document.getElementById("dynamic-content-placeholder");
+
+            sidebarLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    sidebarLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const url = this.getAttribute('data-url');
+                    if (url) {
+                        mainContent.innerHTML = `
+                            <div class="d-flex justify-content-center align-items-center" style="min-height:200px;">
+                                <div class="spinner-border text-primary" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
+                            </div>`;
+                        fetch(url)
+                            .then(res => res.text())
+                            .then(html => {
+                                mainContent.innerHTML = html;
+                                evalScripts(mainContent);
+                            })
+                            .catch(err => {
+                                mainContent.innerHTML = '<div class="alert alert-danger">Không thể tải nội dung.</div>';
+                            });
+                    }
+                });
+            });
+
+            function evalScripts(container) {
+            const scripts = container.querySelectorAll('script');
+            scripts.forEach(oldScript => {
+                const newScript = document.createElement('script');
+                Array.from(oldScript.attributes).forEach(attr => {
+                    newScript.setAttribute(attr.name, attr.value);
+                });
+                newScript.appendChild(document.createTextNode(oldScript.innerHTML));
+                document.body.appendChild(newScript);
+                oldScript.remove();
+            });
+
+                attachUserFormHandler?.(); // nếu có hàm
+                attachOrderButtons?.();    // nếu có phần duyệt đơn
+            }
+                    function attachUserForm() {
+                const form = document.getElementById('form-nguoidung');
+                if (!form) return;
+
+                const toast = (msg, ok = true) => {
+                    const d = document.createElement('div');
+                    d.className = `toast-msg ${ok ? 'success' : 'error'}`;
+                    d.textContent = msg;
+                    document.body.appendChild(d);
+                    setTimeout(() => d.remove(), 2500);
+                };
+
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault(); // Ngăn reload
+
+                    const formData = new FormData(form);
+
+                    fetch(form.action, {
+                        method: 'POST',
+                        body: new URLSearchParams([...formData])
+                    })
+                    .then(res => {
+                        if (!res.ok) throw new Error("Lỗi khi gửi dữ liệu.");
+                        return res.text();
+                    })
+                    .then(html => {
+                        // Gắn lại danh sách người dùng
+                        const container = document.getElementById("list-nguoidung");
+                        if (container) {
+                            container.innerHTML = html;
+                            toast("✔️ Thêm người dùng thành công!");
+                            form.reset(); // Reset lại form
+                        }
+                    })
+                    .catch(err => {
+                        toast("❌ Lỗi: " + err.message, false);
+                    });
+                });
+            }
+
+            function attachOrderButtons() {
+                const toast = (msg, ok = true) => {
+                    const d = document.createElement('div');
+                    d.className = `toast-msg ${ok ? 'success' : 'error'}`;
+                    d.textContent = msg;
+                    document.body.appendChild(d);
+                    setTimeout(() => d.remove(), 2500);
+                };
+
+                document.querySelectorAll('.btn-duyet').forEach(btn => {
+                    btn.addEventListener('click', () => updateOrder(btn, '/DonHangs/DuyetThanhCong'));
+                });
+
+                document.querySelectorAll('.btn-huy').forEach(btn => {
+                    btn.addEventListener('click', () => updateOrder(btn, '/DonHangs/TuChoi'));
+                });
+
+                function updateOrder(btn, url) {
+                    const id = btn.dataset.id;
+                    fetch(url, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded'
+                        },
+                        body: `id=${id}`
+                    })
+                    .then(r => r.json())
+                    .then(res => {
+                        toast(res.message, res.success);
+                        if (res.success) {
+                            btn.closest('.card').remove();
+                        }
+                    })
+                    .catch(() => toast("Lỗi kết nối!", false));
+                }
+            }
+
+        });
+    </script>
+}

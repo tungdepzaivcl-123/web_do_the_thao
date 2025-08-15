@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Đăng nhập Admin";
+}
+
+<h2 class="text-center mt-4">Đăng nhập hệ thống</h2>
+
+<div class="container mt-5" style="max-width: 400px;">
+    <form asp-action="DangNhapAdmin" method="post">
+        <div class="mb-3">
+            <label for="tenDangNhap" class="form-label">Tên đăng nhập</label>
+            <input type="text" class="form-control" id="tenDangNhap" name="tenDangNhap" required>
+        </div>
+        <div class="mb-3">
+            <label for="matKhau" class="form-label">Mật khẩu</label>
+            <input type="password" class="form-control" id="matKhau" name="matKhau" required>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Đăng nhập</button>
+        @if (ViewBag.Loi != null)
+        {
+            <div class="text-danger mt-2">@ViewBag.Loi</div>
+        }
+    </form>
+</div>

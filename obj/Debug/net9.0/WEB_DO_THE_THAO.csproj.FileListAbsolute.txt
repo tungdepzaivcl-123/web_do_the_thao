@@ -1,0 +1,1020 @@
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\appsettings.Development.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\appsettings.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.staticwebassets.runtime.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.staticwebassets.endpoints.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.exe
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.deps.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.runtimeconfig.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.pdb
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Azure.Core.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Azure.Identity.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Humanizer.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.ClientModel.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.CodeDom.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Memory.Data.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Text.Json.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.csproj.AssemblyReference.cache
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.GeneratedMSBuildEditorConfig.editorconfig
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.AssemblyInfoInputs.cache
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.AssemblyInfo.cs
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.csproj.CoreCompileInputs.cache
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.MvcApplicationPartsAssemblyInfo.cache
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.RazorAssemblyInfo.cache
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.RazorAssemblyInfo.cs
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\bundle\WEB_DO_THE_THAO.styles.css
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\projectbundle\WEB_DO_THE_THAO.bundle.scp.css
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\74szt1inn0-b9sayid5wm.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0zb97t93lm-61n19gt1b8.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0kgkyvak8h-xtxxf3hu2r.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\km41rh3fft-bqjiyaj88i.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ohanmm3u6m-c2jlpeoesf.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6c1hismodq-erw9l3u2r3.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0y3plp5xh9-aexeepp0ev.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\qdh6yu6dj0-d7shbmvgxk.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\dzfnju112t-ausgxo2sd3.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\aonmwirkb2-k8d9w2qqmf.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\qabc06dcos-cosvhxvwiu.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\bnayftvq9w-ub07r2b239.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\vuwd41ckid-fvhpjtyr6v.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\aq8sip9tcx-b7pk76d08c.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\149yh4xsq7-fsbi9cje9m.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\q7z8f6g4v7-rzd6atqjts.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6qfy4pj517-ee0r1s7dh0.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\y1fr35mngi-dxx9fxp4il.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\f6oaox3nu0-jd9uben2k1.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\tlxz6ziygj-khv3u5hwcm.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6e9el2ou42-r4e9w2rdcm.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ne9ybxhjwk-lcd1t2u6c8.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\wjpnfha5bk-c2oey78nd0.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\7pm9o2dvnq-tdbxkamptv.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\pzu9zq7a22-j5mq2jizvt.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\yiw8pveawl-06098lyss8.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\md2yipy1b5-nvvlpmu67g.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\vpcf9kulbk-s35ty4nyc5.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\w24m6hqs3v-pj5nd1wqec.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\feid5mf22e-46ein0sx1k.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\kjcbniklx4-v0zj4ognzu.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\l974x297v5-37tfw0ft22.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\kw300cm4co-hrwsygsryq.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ewyhnhvfei-pk9g2wxc8p.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\p28oapeqgv-ft3s53vfgj.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\3a6qnq04x5-6cfz1n2cew.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\m8xw90uftc-6pdc2jztkx.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\82le2eveo4-493y06b0oq.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\amlws00m1c-iovd86k7lj.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\2xwovy8p1s-vr1egmr9el.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\rhtan8jm08-kbrnm935zg.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\yho3ov6qb5-jj8uyg4cgr.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\p3r95pcfi9-y7v9cxd14o.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\sk43i5z0ul-notf2xhcfb.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\9bh37srl36-h1s4sie4z3.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\nfhilbf5jb-63fj8s7r0e.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\v4bod64nyh-0j3bgjxly4.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\12g1kq7kpv-47otxtyo56.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\03po1ijqdw-4v8eqarkd7.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\c3q9zxlqsv-356vix0kms.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\8eg8koj58l-83jwlth58m.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\mzvi42ugyf-mrlpezrjn3.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\el17z0o822-lzl9nlhx6b.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\rxeh0diq08-ag7o75518u.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\cix5as0luz-x0q3zqp4vz.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\9cabrno1s9-0i3buxo5is.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\xkz31neerb-o1o13a6vjx.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\5k6wl1muof-ttgo8qnofa.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\xsdpcoyzy6-2z0ns9nrw6.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ibafq9ppwq-muycvpuwrr.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\24kh58kf9a-87fc7y1x7t.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\04y8urm747-mlv21k5csn.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\r1n3eguiha-dl03ss7qe2.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\jdgjwkc4t7-dl03ss7qe2.gz
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.build.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.development.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssets.props
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.build.WEB_DO_THE_THAO.props
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.WEB_DO_THE_THAO.props
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.WEB_DO_THE_THAO.props
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.pack.json
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_T.091BCFBA.Up2Date
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\refint\WEB_DO_THE_THAO.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.pdb
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.genruntimeconfig.cache
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\obj\Debug\net9.0\ref\WEB_DO_THE_THAO.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Common.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\hhaha\Web_Do_The_Thao\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\appsettings.Development.json
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\appsettings.json
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.staticwebassets.endpoints.json
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.staticwebassets.runtime.json
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.exe
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.deps.json
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.runtimeconfig.json
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.pdb
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Azure.Core.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Azure.Identity.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Humanizer.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Common.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.ClientModel.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.CodeDom.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Memory.Data.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Text.Json.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.csproj.AssemblyReference.cache
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.GeneratedMSBuildEditorConfig.editorconfig
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.AssemblyInfoInputs.cache
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.AssemblyInfo.cs
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.csproj.CoreCompileInputs.cache
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.MvcApplicationPartsAssemblyInfo.cache
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.RazorAssemblyInfo.cache
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.RazorAssemblyInfo.cs
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\bundle\WEB_DO_THE_THAO.styles.css
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\projectbundle\WEB_DO_THE_THAO.bundle.scp.css
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\74szt1inn0-b9sayid5wm.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0zb97t93lm-61n19gt1b8.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0kgkyvak8h-xtxxf3hu2r.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\km41rh3fft-bqjiyaj88i.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ohanmm3u6m-c2jlpeoesf.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6c1hismodq-erw9l3u2r3.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0y3plp5xh9-aexeepp0ev.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\qdh6yu6dj0-d7shbmvgxk.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\dzfnju112t-ausgxo2sd3.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\aonmwirkb2-k8d9w2qqmf.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\qabc06dcos-cosvhxvwiu.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\bnayftvq9w-ub07r2b239.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\vuwd41ckid-fvhpjtyr6v.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\aq8sip9tcx-b7pk76d08c.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\149yh4xsq7-fsbi9cje9m.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\q7z8f6g4v7-rzd6atqjts.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6qfy4pj517-ee0r1s7dh0.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\y1fr35mngi-dxx9fxp4il.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\f6oaox3nu0-jd9uben2k1.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\tlxz6ziygj-khv3u5hwcm.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6e9el2ou42-r4e9w2rdcm.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ne9ybxhjwk-lcd1t2u6c8.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\wjpnfha5bk-c2oey78nd0.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\7pm9o2dvnq-tdbxkamptv.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\pzu9zq7a22-j5mq2jizvt.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\yiw8pveawl-06098lyss8.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\md2yipy1b5-nvvlpmu67g.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\vpcf9kulbk-s35ty4nyc5.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\w24m6hqs3v-pj5nd1wqec.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\feid5mf22e-46ein0sx1k.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\kjcbniklx4-v0zj4ognzu.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\l974x297v5-37tfw0ft22.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\kw300cm4co-hrwsygsryq.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ewyhnhvfei-pk9g2wxc8p.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\p28oapeqgv-ft3s53vfgj.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\3a6qnq04x5-6cfz1n2cew.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\m8xw90uftc-6pdc2jztkx.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\82le2eveo4-493y06b0oq.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\amlws00m1c-iovd86k7lj.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\2xwovy8p1s-vr1egmr9el.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\rhtan8jm08-kbrnm935zg.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\yho3ov6qb5-jj8uyg4cgr.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\p3r95pcfi9-y7v9cxd14o.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\sk43i5z0ul-notf2xhcfb.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\9bh37srl36-h1s4sie4z3.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\nfhilbf5jb-63fj8s7r0e.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\v4bod64nyh-0j3bgjxly4.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\12g1kq7kpv-47otxtyo56.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\03po1ijqdw-4v8eqarkd7.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\c3q9zxlqsv-356vix0kms.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\8eg8koj58l-83jwlth58m.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\mzvi42ugyf-mrlpezrjn3.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\el17z0o822-lzl9nlhx6b.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\rxeh0diq08-ag7o75518u.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\cix5as0luz-x0q3zqp4vz.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\9cabrno1s9-0i3buxo5is.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\xkz31neerb-o1o13a6vjx.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\5k6wl1muof-ttgo8qnofa.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\xsdpcoyzy6-2z0ns9nrw6.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ibafq9ppwq-muycvpuwrr.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\24kh58kf9a-87fc7y1x7t.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\04y8urm747-mlv21k5csn.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\r1n3eguiha-dl03ss7qe2.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\jdgjwkc4t7-dl03ss7qe2.gz
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.build.json
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.development.json
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssets.props
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.build.WEB_DO_THE_THAO.props
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.WEB_DO_THE_THAO.props
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.WEB_DO_THE_THAO.props
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.pack.json
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_T.091BCFBA.Up2Date
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\refint\WEB_DO_THE_THAO.dll
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.pdb
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.genruntimeconfig.cache
+D:\BTL\New folder\WEB_DO_THE_THAO\obj\Debug\net9.0\ref\WEB_DO_THE_THAO.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\appsettings.Development.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\appsettings.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.staticwebassets.endpoints.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.staticwebassets.runtime.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.exe
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.deps.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.runtimeconfig.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\WEB_DO_THE_THAO.pdb
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Azure.Core.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Azure.Identity.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Humanizer.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Common.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Configuration.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Frameworks.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.LibraryModel.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Packaging.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.ProjectModel.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Protocol.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\NuGet.Versioning.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.ClientModel.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.CodeDom.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Memory.Data.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\System.Text.Json.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\af\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ar\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\az\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\bg\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\da\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\el\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fa\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\he\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\hr\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\hu\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\hy\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\id\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\is\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ku\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\lv\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\mt\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\nb\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\nl\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ro\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\sk\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\sl\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\sr\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\sv\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\uk\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\vi\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.csproj.AssemblyReference.cache
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.GeneratedMSBuildEditorConfig.editorconfig
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.AssemblyInfoInputs.cache
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.AssemblyInfo.cs
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.csproj.CoreCompileInputs.cache
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.MvcApplicationPartsAssemblyInfo.cache
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.RazorAssemblyInfo.cache
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.RazorAssemblyInfo.cs
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\bundle\WEB_DO_THE_THAO.styles.css
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\scopedcss\projectbundle\WEB_DO_THE_THAO.bundle.scp.css
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\74szt1inn0-b9sayid5wm.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0zb97t93lm-61n19gt1b8.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0kgkyvak8h-xtxxf3hu2r.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\km41rh3fft-bqjiyaj88i.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ohanmm3u6m-c2jlpeoesf.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6c1hismodq-erw9l3u2r3.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\0y3plp5xh9-aexeepp0ev.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\qdh6yu6dj0-d7shbmvgxk.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\dzfnju112t-ausgxo2sd3.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\aonmwirkb2-k8d9w2qqmf.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\qabc06dcos-cosvhxvwiu.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\bnayftvq9w-ub07r2b239.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\vuwd41ckid-fvhpjtyr6v.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\aq8sip9tcx-b7pk76d08c.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\149yh4xsq7-fsbi9cje9m.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\q7z8f6g4v7-rzd6atqjts.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6qfy4pj517-ee0r1s7dh0.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\y1fr35mngi-dxx9fxp4il.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\f6oaox3nu0-jd9uben2k1.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\tlxz6ziygj-khv3u5hwcm.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\6e9el2ou42-r4e9w2rdcm.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ne9ybxhjwk-lcd1t2u6c8.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\wjpnfha5bk-c2oey78nd0.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\7pm9o2dvnq-tdbxkamptv.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\pzu9zq7a22-j5mq2jizvt.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\yiw8pveawl-06098lyss8.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\md2yipy1b5-nvvlpmu67g.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\vpcf9kulbk-s35ty4nyc5.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\w24m6hqs3v-pj5nd1wqec.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\feid5mf22e-46ein0sx1k.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\kjcbniklx4-v0zj4ognzu.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\l974x297v5-37tfw0ft22.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\kw300cm4co-hrwsygsryq.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ewyhnhvfei-pk9g2wxc8p.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\p28oapeqgv-ft3s53vfgj.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\3a6qnq04x5-6cfz1n2cew.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\m8xw90uftc-6pdc2jztkx.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\82le2eveo4-493y06b0oq.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\amlws00m1c-iovd86k7lj.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\2xwovy8p1s-vr1egmr9el.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\rhtan8jm08-kbrnm935zg.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\yho3ov6qb5-jj8uyg4cgr.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\p3r95pcfi9-y7v9cxd14o.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\sk43i5z0ul-notf2xhcfb.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\9bh37srl36-h1s4sie4z3.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\nfhilbf5jb-63fj8s7r0e.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\v4bod64nyh-0j3bgjxly4.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\12g1kq7kpv-47otxtyo56.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\03po1ijqdw-4v8eqarkd7.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\c3q9zxlqsv-356vix0kms.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\8eg8koj58l-83jwlth58m.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\mzvi42ugyf-mrlpezrjn3.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\el17z0o822-lzl9nlhx6b.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\rxeh0diq08-ag7o75518u.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\cix5as0luz-x0q3zqp4vz.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\9cabrno1s9-0i3buxo5is.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\xkz31neerb-o1o13a6vjx.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\5k6wl1muof-ttgo8qnofa.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\xsdpcoyzy6-2z0ns9nrw6.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\ibafq9ppwq-muycvpuwrr.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\24kh58kf9a-87fc7y1x7t.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\04y8urm747-mlv21k5csn.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\r1n3eguiha-dl03ss7qe2.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\compressed\jdgjwkc4t7-dl03ss7qe2.gz
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.build.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.development.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssets.props
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.WEB_DO_THE_THAO.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.build.WEB_DO_THE_THAO.props
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.WEB_DO_THE_THAO.props
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.WEB_DO_THE_THAO.props
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.pack.json
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_T.091BCFBA.Up2Date
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\refint\WEB_DO_THE_THAO.dll
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.pdb
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\WEB_DO_THE_THAO.genruntimeconfig.cache
+D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\obj\Debug\net9.0\ref\WEB_DO_THE_THAO.dll

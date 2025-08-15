@@ -1,0 +1,103 @@
+﻿@model IEnumerable<WEB_DO_THE_THAO.Models.DonHang>
+
+@{
+    ViewData["Title"] = "Duyệt đơn hàng";
+
+}
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="fas fa-check-circle me-2"></i> @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <i class="fas fa-exclamation-triangle me-2"></i> @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+<div class="mb-4 text-start">
+    <a href="@Url.Action("Dashboard", "Admins")" class="btn btn-outline-primary rounded-pill">
+        <i class="fas fa-arrow-left me-2"></i> Quay về trang Menu
+    </a>
+</div>
+<h2 class="mb-4">📝 Danh sách đơn hàng chờ duyệt</h2>
+
+@foreach (var don in Model)
+{
+    <div class="card mb-3 shadow-sm">
+        <div class="card-header bg-light d-flex justify-content-between">
+            <strong>Đơn hàng #@don.MaDonHang</strong>
+            <span class="text-muted">Ngày đặt: @don.NgayDat?.ToString("dd/MM/yyyy HH:mm")</span>
+        </div>
+
+        <div class="card-body">
+            <p><strong>Khách hàng:</strong> @don.MaNguoiDungNavigation?.HoTen</p>
+            <p><strong>Email:</strong> @don.MaNguoiDungNavigation?.Email</p>
+            <p><strong>Phương thức thanh toán:</strong> @don.MaPhuongThucNavigation?.TenPhuongThuc</p>
+            <p><strong>Trạng thái:</strong> <span class="badge bg-warning text-dark">@don.TrangThai</span></p>
+            <p><strong>Tổng tiền:</strong> <span class="text-danger fw-bold">@don.TongTien.ToString("N0") đ</span></p>
+
+            <h5>🛒 Chi tiết sản phẩm:</h5>
+            <ul>
+                @foreach (var item in don.ChiTietDonHangs)
+                {
+                    <li>
+                        @item.MaSanPhamNavigation?.TenSanPham
+                        | Size: @item.MaSizeNavigation?.TenSize
+                        | SL: @item.SoLuong
+                        | Đơn giá: @item.DonGia?.ToString("N0") đ
+                    </li>
+                }
+            </ul>
+
+            <div class="mt-3 d-flex gap-2">
+                <button class="btn btn-success btn-sm btn-duyet" data-id="@don.MaDonHang">✔️ Duyệt</button>
+                <button class="btn btn-danger btn-sm btn-huy" data-id="@don.MaDonHang">❌ Từ chối</button>
+            </div>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+                    const toast = (msg, ok = true) => {
+                        const d = document.createElement('div');
+                        d.className = `toast-msg ${ok ? 'success' : 'error'}`;
+                        d.textContent = msg;
+                        document.body.appendChild(d);
+                        setTimeout(() => d.remove(), 2500);
+                    };
+
+                    document.querySelectorAll('.btn-duyet').forEach(btn => {
+                        btn.addEventListener('click', () => updateOrder(btn, '/DonHangs/DuyetThanhCong'));
+                    });
+
+                    document.querySelectorAll('.btn-huy').forEach(btn => {
+                        btn.addEventListener('click', () => updateOrder(btn, '/DonHangs/TuChoi'));
+                    });
+
+                    function updateOrder(btn, url) {
+                        const id = btn.dataset.id;
+                        fetch(url, {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/x-www-form-urlencoded'
+                            },
+                            body: `id=${id}`
+                        })
+                        .then(r => r.json())
+                        .then(res => {
+                            toast(res.message, res.success);
+                            if (res.success) {
+                                btn.closest('.card').remove(); // Xoá thẻ đơn hàng
+                            }
+                        })
+                        .catch(() => toast("Lỗi kết nối!", false));
+                    }
+                });
+            </script>
+
+        </div>
+    </div>
+}

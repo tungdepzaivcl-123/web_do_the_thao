@@ -1,0 +1,101 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = WEB_DO_THE_THAO
+build_property.RootNamespace = WEB_DO_THE_THAO
+build_property.ProjectDir = D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\BTL\DE_TAI_7_NGO_KHANH_TUNG\WEB_DO_THE_THAO
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Admins/DangNhapAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5zXERhbmdOaGFwQWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Admins/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5zXERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Auth/LoginRegister.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQXV0aFxMb2dpblJlZ2lzdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Cart/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FydFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Donhangs/DuyetDon.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9uaGFuZ3NcRHV5ZXREb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/IndexKH/IndexMeNu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5kZXhLSFxJbmRleE1lTnUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/LichSuMuaHang/LichSuMuaHang.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGljaFN1TXVhSGFuZ1xMaWNoU3VNdWFIYW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/NguoiDungs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lEdW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/SanPhamMN/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbU1OXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/SanPhamMN/_SanPhamCards.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbU1OXF9TYW5QaGFtQ2FyZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/SanPhams/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BTL/DE_TAI_7_NGO_KHANH_TUNG/WEB_DO_THE_THAO/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-1y6go8rlq1

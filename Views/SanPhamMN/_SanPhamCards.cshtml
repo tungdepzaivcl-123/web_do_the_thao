@@ -1,0 +1,33 @@
+﻿@model List<WEB_DO_THE_THAO.Models.SanPham>
+
+@if (Model != null && Model.Any())
+{
+    <div class="row g-4">
+        @foreach (var sp in Model)
+        {
+            <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="~/images/@(sp.HinhAnh ?? "default.jpg")" class="card-img-top" alt="@sp.TenSanPham" />
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="card-title text-truncate">@sp.TenSanPham</h6>
+                        <p class="fw-bold">@sp.Gia.ToString("N0") ₫</p>
+                        <div class="mt-auto">
+                            <a href="#"
+                               class="btn btn-sm btn-outline-success rounded-pill add-to-cart-btn w-100"
+                               data-masp="@sp.MaSanPham">
+                                🛒 Thêm vào giỏ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <div class="text-center text-muted py-5">
+        <i class="fas fa-box-open fa-2x mb-3"></i>
+        <p>Không tìm thấy sản phẩm phù hợp.</p>
+    </div>
+}
